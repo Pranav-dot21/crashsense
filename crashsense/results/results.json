@@ -1,0 +1,62 @@
+{
+  "n": 300,
+  "seed": 7,
+  "per_scenario": {
+    "smooth_urban": {
+      "normal_ride": 0.0,
+      "pothole": 0.0,
+      "speed_breaker": 0.0,
+      "hard_braking": 0.0,
+      "phone_drop_stationary": 0.023333333333333334,
+      "phone_falls_while_riding": 1.0,
+      "crash_highspeed": 1.0,
+      "crash_lowspeed_fall": 0.85,
+      "crash_rider_moves_phone": 0.9433333333333334
+    },
+    "rough_rural": {
+      "normal_ride": 0.0,
+      "pothole": 0.0,
+      "speed_breaker": 0.0,
+      "hard_braking": 0.0,
+      "phone_drop_stationary": 0.10666666666666667,
+      "phone_falls_while_riding": 0.91,
+      "crash_highspeed": 0.91,
+      "crash_lowspeed_fall": 0.8233333333333334,
+      "crash_rider_moves_phone": 0.82
+    },
+    "pocket_carry": {
+      "normal_ride": 0.0,
+      "pothole": 0.0,
+      "speed_breaker": 0.0,
+      "hard_braking": 0.0,
+      "phone_drop_stationary": 0.03,
+      "phone_falls_while_riding": 0.9833333333333333,
+      "crash_highspeed": 1.0,
+      "crash_lowspeed_fall": 0.36,
+      "crash_rider_moves_phone": 0.9866666666666667
+    }
+  },
+  "summary": {
+    "smooth_urban": {
+      "crash_recall": 0.931,
+      "false_alert_rate_avg_negative": 0.171,
+      "false_alert_rate_excl_hard_negative": 0.005,
+      "precision_equal_weight": 0.732,
+      "normal_ride_false_alerts": 0.0
+    },
+    "rough_rural": {
+      "crash_recall": 0.851,
+      "false_alert_rate_avg_negative": 0.169,
+      "false_alert_rate_excl_hard_negative": 0.021,
+      "precision_equal_weight": 0.715,
+      "normal_ride_false_alerts": 0.0
+    },
+    "pocket_carry": {
+      "crash_recall": 0.782,
+      "false_alert_rate_avg_negative": 0.169,
+      "false_alert_rate_excl_hard_negative": 0.006,
+      "precision_equal_weight": 0.698,
+      "normal_ride_false_alerts": 0.0
+    }
+  }
+}

@@ -1,0 +1,3 @@
+# stdlib only. Optional: matplotlib (evaluate.py chart), boto3 (SNS notifier / Lambda)
+matplotlib>=3.5
+boto3>=1.28
